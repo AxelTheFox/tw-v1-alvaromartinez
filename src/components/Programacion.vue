@@ -5,17 +5,17 @@ const dias = [
         actuaciones: [
             { hora: '18:00', artista: 'DJ SONT' },
             { hora: '20:00', artista: 'NEW LIMIT' },
-            { hora: '22:00', artista: 'PONT AERI' },
-            { hora: '00:00', artista: 'PASTIS & BUENRI' },
+            { hora: '22:00', artista: 'PASTIS & BUENRI' },
+            { hora: '00:00', artista: 'PONT AERI' },
         ],
     },
     {
         nombre: 'DOMINGO 18 JULIO',
         actuaciones: [
-            { hora: '18:00', artista: 'DJ RUBOY' },
-            { hora: '20:00', artista: 'SISTEMA 3' },
-            { hora: '22:00', artista: 'XAVI METRALLA' },
-            { hora: '00:00', artista: 'DJ SKUDERO' },
+            { hora: '18:00', artista: 'SISTEMA 3' },
+            { hora: '20:00', artista: 'XAVI METRELLA' },
+            { hora: '22:00', artista: 'DJ SKUDERO' },
+            { hora: '00:00', artista: 'DJ RUBOY' },
         ],
     },
 ]

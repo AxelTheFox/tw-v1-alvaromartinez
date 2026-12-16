@@ -9,5 +9,5 @@ import Programacion from "./components/Programacion.vue";
   <Header />
   <Countdown />
   <CartelArtistas />
-  <Programación />
+  <Programacion />
 </template>
