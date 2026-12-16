@@ -3,21 +3,18 @@ const entradas = [
     {
         nombre: 'GENERAL',
         precio: '35€',
-        descripcion: 'Acceso a los dos días del festival.',
-        ventajas: ['Acceso al recinto', 'Acceso a todos los conciertos'],
+        ventajas: ['Acceso al recinto', 'Todos los conciertos'],
         recomendada: false,
     },
     {
         nombre: 'VIP',
         precio: '60€',
-        descripcion: 'Disfruta del festival con ventajas exclusivas.',
         ventajas: ['Acceso preferente', 'Zona VIP', 'Barra exclusiva'],
         recomendada: true,
     },
     {
         nombre: 'BACKSTAGE',
         precio: '90€',
-        descripcion: 'Vive una experiencia única detrás del escenario.',
         ventajas: ['Acceso preferente', 'Zona backstage', 'Zona VIP'],
         recomendada: false,
     },
@@ -25,25 +22,18 @@ const entradas = [
 </script>
 
 <template>
-    <section id="entradas" class="bg-slate-950 text-white py-20 px-6">
+    <section id="entradas" class="bg-slate-950 text-white py-16 px-6">
         <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-12">
-                <p class="text-pink-400 uppercase tracking-[0.3em] font-semibold text-sm">No te quedes fuera</p>
-                <h2 class="text-4xl md:text-5xl font-black mt-3">CONSIGUE TU ENTRADA</h2>
-                <p class="text-slate-400 mt-4">Elige cómo quieres vivir REMEMBER FEST.</p>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 items-stretch">
-                <article v-for="entrada in entradas" :key="entrada.nombre" :class="entrada.recomendada
-                    ? 'border-2 border-pink-400 bg-gradient-to-br from-purple-900 to-slate-900 scale-105 shadow-xl shadow-pink-900/20'
-                    : 'border border-purple-500/30 bg-slate-900'" class="rounded-2xl p-8 text-center flex flex-col">
-                    <p v-if="entrada.recomendada" class="text-pink-400 text-sm font-bold uppercase tracking-widest mb-4">Recomendada</p>
-                    <h3 class="text-2xl font-black mb-4">{{ entrada.nombre }}</h3>
-                    <p class="text-5xl font-black text-pink-400 mb-4">{{ entrada.precio }}</p>
-                    <p class="text-slate-300 mb-6">{{ entrada.descripcion }}</p>
-                    <ul class="text-sm text-slate-300 space-y-3 mb-8"><li v-for="ventaja in entrada.ventajas" :key="ventaja">✓ {{ ventaja }}</li></ul>
-                    <a href="#" class="mt-auto block rounded-full py-3 px-6 font-bold
-                    bg-gradient-to-r from-pink-500 to-purple-600 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4
-                    focus-visible:outline-white transition duration-300">ELEGIR ENTRADA</a>
+            <h2 class="text-4xl font-black text-center mb-10">CONSIGUE TU ENTRADA</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <article v-for="entrada in entradas" :key="entrada.nombre"
+                :class="entrada.recomendada ? 'border-pink-400 bg-purple-950 scale-105' : 'border-purple-800 bg-slate-900'"
+                class="border-2 rounded-xl p-6 text-center">
+                    <p v-if="entrada.recomendada" class="text-pink-400 font-bold mb-3">RECOMENDADA</p>
+                    <h3 class="text-2xl font-bold mb-3">{{ entrada.nombre }}</h3>
+                    <p class="text-4xl font-black text-pink-400 mb-5">{{ entrada.precio }}</p>
+                    <ul class="text-slate-300 text-sm space-y-3 mb-6"><li v-for="ventaja in entrada.ventajas" :key="ventaja">✓ {{ ventaja }}</li></ul>
+                    <a href="#" class="inline-block bg-pink-600 hover:bg-purple-600 rounded-full px-6 py-3 font-bold transition">ELEGIR ENTRADA</a>
                 </article>
             </div>
         </div>
