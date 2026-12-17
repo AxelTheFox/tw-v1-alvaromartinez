@@ -1,11 +1,9 @@
 # REMEMBER FEST
 
 ## Descripción
-
 He realizado una página web promocional para un festival ficticio de música remember y makina, utilizando Vue y Tailwind CSS 4. El objetivo es presentar el cartel de artistas, la programación de los dos días del festival y las diferentes opciones de entradas.
 
 ## Tecnologías
-
 - Vue 3
 - JavaScript
 - HTML5
@@ -13,7 +11,6 @@ He realizado una página web promocional para un festival ficticio de música re
 - Vite
 
 ## Componentes
-
 El proyecto está estructurado en varios componentes:
 
 - Header
@@ -32,7 +29,6 @@ La web se adapta a móviles, tablets y ordenadores mediante las utilidades respo
 Las tarjetas de artistas y entradas se distribuyen en una, dos o tres columnas según el tamaño de la pantalla.
 
 ## Funcionalidades
-
 - Cabecera a pantalla completa con el nombre y las fechas del festival.
 - Fondo con degradado y diseño adaptado a diferentes dispositivos.
 - Cuenta atrás con días, horas, minutos y segundos.
@@ -42,3 +38,16 @@ Las tarjetas de artistas y entradas se distribuyen en una, dos o tres columnas s
 - Entrada VIP destacada como opción recomendada.
 - Footer con enlaces a redes sociales.
 - Diseño responsive para móviles, tablets y ordenadores.
+
+## Instalación
+Antes de clonar y ejecutar el proyecto es necesario tener Git y Node.js instalados en el equipo.
+
+Para ejecutar el proyecto hay que realizar estos pasos en una terminal:
+
+```bash
+git clone URL_DEL_REPOSITORIO
+cd tw-v1-alvaromartinez
+npm install
+npm run dev
+```
+Una vez iniciado el servidor, abrir `http://localhost:5173/` en el navegador.
