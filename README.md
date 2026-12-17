@@ -45,7 +45,7 @@ Antes de clonar y ejecutar el proyecto es necesario tener Git y Node.js instalad
 Para ejecutar el proyecto hay que realizar estos pasos en una terminal:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/AxelTheFox/tw-v1-alvaromartinez.git
 cd tw-v1-alvaromartinez
 npm install
 npm run dev
