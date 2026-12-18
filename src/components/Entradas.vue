@@ -28,12 +28,13 @@ const entradas = [
             <div class="grid md:grid-cols-3 gap-6">
                 <article v-for="entrada in entradas" :key="entrada.nombre"
                 :class="entrada.recomendada ? 'border-pink-400 bg-purple-950 scale-105' : 'border-purple-800 bg-slate-900'"
-                class="border-2 rounded-xl p-6 text-center">
+                class="border-2 rounded-xl p-6 text-center transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-xl">
                     <p v-if="entrada.recomendada" class="text-pink-400 font-bold mb-3">RECOMENDADA</p>
                     <h3 class="text-2xl font-bold mb-3">{{ entrada.nombre }}</h3>
                     <p class="text-4xl font-black text-pink-400 mb-5">{{ entrada.precio }}</p>
                     <ul class="text-slate-300 text-sm space-y-3 mb-6"><li v-for="ventaja in entrada.ventajas" :key="ventaja">✓ {{ ventaja }}</li></ul>
-                    <a href="#" class="inline-block bg-pink-600 hover:bg-purple-600 rounded-full px-6 py-3 font-bold transition">ELEGIR ENTRADA</a>
+                    <a href="#" class="inline-block bg-pink-600 hover:bg-purple-600 hover:scale-105 rounded-full px-6 py-3 font-bold transition-all duration-300 ease-in-out">
+                    ELEGIR ENTRADA</a>
                 </article>
             </div>
         </div>
